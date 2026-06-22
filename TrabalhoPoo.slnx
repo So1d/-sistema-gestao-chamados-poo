@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TrabalhoPoo.Application/TrabalhoPoo.Application.csproj" />
+  <Project Path="TrabalhoPoo.ConsoleApp/TrabalhoPoo.ConsoleApp.csproj" />
+  <Project Path="TrabalhoPoo.Domain/TrabalhoPoo.Domain.csproj" />
+  <Project Path="TrabalhoPoo.Infrastructure/TrabalhoPoo.Infrastructure.csproj" />
+  <Project Path="TrabalhoPoo.Tests/TrabalhoPoo.Tests.csproj" />
+</Solution>

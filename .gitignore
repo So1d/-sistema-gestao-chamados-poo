@@ -9,7 +9,6 @@
 *.suo
 *.userosscache
 *.sln.docstates
-
 ## Visual Studio Code
 .vscode/
 
@@ -26,3 +25,8 @@ Thumbs.db
 *.suo
 *.user
 *.userprefs
+
+Cler.pdf
+RELATORIO_POO_DEFESA.md
+USO_IA.pdf
+relatorio.pdf
